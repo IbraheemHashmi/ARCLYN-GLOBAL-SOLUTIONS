@@ -1,0 +1,65 @@
+.footer {
+  background-color: #450a0a;
+  color: var(--color-text-light);
+  padding: 80px 0 40px;
+  margin-top: auto;
+}
+
+.footerGrid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 48px;
+  margin-bottom: 64px;
+}
+
+.brandDescription {
+  margin-top: 24px;
+  font-size: 0.875rem;
+  line-height: 1.8;
+  max-width: 320px;
+}
+
+.columnHeading {
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+.linkList {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.linkList a {
+  font-size: 0.875rem;
+  transition: color 0.2s ease;
+}
+
+.linkList a:hover {
+  color: white;
+}
+
+.contactItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+
+.contactIcon {
+  color: var(--color-primary-red);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.bottomBar {
+  border-top: 1px solid rgba(255,255,255,0.1);
+  padding-top: 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.875rem;
+}
